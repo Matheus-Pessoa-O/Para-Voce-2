@@ -41,7 +41,8 @@ h1{
 .buttons{
     display:flex;
     gap:50px;
-    justify-content:flex-start;
+    justify-content:center;
+    align-items:center;
 }
 
 button{
@@ -58,7 +59,7 @@ button{
 #sim{
     background:#ff4d8d;
     color:white;
-     position:left;
+     
 }
 
 #sim:hover{
@@ -68,7 +69,7 @@ button{
 #nao{
     background:white;
     color:#ff4d8d;
-    position:absolute; 
+  
 }
 
 .heart{
@@ -151,6 +152,7 @@ nao.addEventListener("mouseover", () => {
     const maxX = window.innerWidth - nao.offsetWidth;
     const maxY = window.innerHeight - nao.offsetHeight;
 
+    nao.style.position = "fixed";
     nao.style.left = Math.random()*maxX + "px";
     nao.style.top = Math.random()*maxY + "px";
 });
