@@ -68,7 +68,7 @@ button{
 #nao{
     background:white;
     color:#ff4d8d;
-    position:absolute;
+    position:rigth;
 }
 
 .heart{
@@ -151,7 +151,7 @@ nao.addEventListener("mouseover", () => {
     const maxX = window.innerWidth - nao.offsetWidth;
     const maxY = window.innerHeight - nao.offsetHeight;
 
-    nao.style.rigth = Math.random()*maxX + "px";
+    nao.style.left = Math.random()*maxX + "px";
     nao.style.top = Math.random()*maxY + "px";
 });
 
